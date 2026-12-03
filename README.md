@@ -2,6 +2,8 @@
 
 A Python learning documentation site built with [MyST Markdown](https://mystmd.org/).
 
+Repository: [tavninz/tn-ms](https://github.com/tavninz/tn-ms)
+
 ## Local development
 
 ```bash

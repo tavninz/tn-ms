@@ -7,7 +7,7 @@ project:
   keywords: [python, tutorial, myst, programming, basics, advanced]
   authors:
     - name: TN-MS
-  github: https://github.com/tn-ms/tn-ms.github.io
+  github: https://github.com/tavninz/tn-ms
   toc:
     - file: index.md
     - file: course-guide.md
@@ -49,5 +49,5 @@ site:
   nav: []
   actions:
     - title: GitHub
-      url: https://github.com/tn-ms/tn-ms.github.io
+      url: https://github.com/tavninz/tn-ms
   domains: []
