@@ -2,7 +2,7 @@
 
 Programming courses and documentation.
 
-Repository: [tavninz/tn-ms](https://github.com/tavninz/tn-ms)
+Repository: [GitHub](https://github.com/tavninz/tn-ms)
 
 ## Structure
 
