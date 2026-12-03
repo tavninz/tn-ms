@@ -19,7 +19,3 @@ Explore the courses below. More content will be added over time.
 :::{tip}
 Start with [Python](course/python/index.md) if you're new to programming, or jump to any course you're interested in.
 :::
-
-```{note}
-This site is built with [MyST Markdown](https://mystmd.org/). Courses are added and updated continuously.
-```
