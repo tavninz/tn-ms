@@ -62,3 +62,9 @@ from my_package.math_utils import add
 :::{tip}
 Prefer the standard library before adding third-party dependencies.
 :::
+
+## Practice
+
+:::{tip} Try it yourself
+Create a `utils.py` with a function, import it from another file, and also try one standard library module like `datetime`.
+:::

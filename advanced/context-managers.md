@@ -56,3 +56,9 @@ with open("in.txt", "r", encoding="utf-8") as src, \
 :::{note}
 `__exit__` receives exception info if an error occurred inside the `with` block. Returning `True` suppresses the exception (use carefully).
 :::
+
+## Practice
+
+:::{tip} Try it yourself
+Create a context manager that prints 'start'/'end' around a block and use it with `with`.
+:::

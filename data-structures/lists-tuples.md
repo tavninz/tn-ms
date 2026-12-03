@@ -53,3 +53,9 @@ A single-element tuple needs a comma: `t = (1,)`, not `(1)`.
 
 - **List**: collection changes over time.
 - **Tuple**: fixed structure, can be used as dict keys (if elements are hashable).
+
+## Practice
+
+:::{tip} Try it yourself
+Create a list of 5 numbers, print the max/min/sorted list, then store coordinates as a tuple and unpack them.
+:::

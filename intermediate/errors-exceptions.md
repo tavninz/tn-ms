@@ -65,3 +65,9 @@ raise ConfigError("Missing API key")
 :::{tip}
 Catch specific exceptions. Avoid bare `except:` unless you re-raise or have a very good reason.
 :::
+
+## Practice
+
+:::{tip} Try it yourself
+Write a function that converts input to int and handles `ValueError` with a friendly message.
+:::

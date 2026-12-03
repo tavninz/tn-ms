@@ -63,3 +63,9 @@ mypy your_script.py
 :::{tip}
 Add type hints gradually. Start at public function boundaries and data models.
 :::
+
+## Practice
+
+:::{tip} Try it yourself
+Add type hints to 3 functions and run `mypy` or `pyright` on them.
+:::

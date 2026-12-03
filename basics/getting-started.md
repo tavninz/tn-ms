@@ -59,3 +59,9 @@ if total > 100:
 :::{note}
 Python uses indentation to define code blocks, not braces `{}`.
 :::
+
+## Practice
+
+:::{tip} Try it yourself
+Create a file named `practice.py`, print your name and today's goal, then run it from the terminal.
+:::

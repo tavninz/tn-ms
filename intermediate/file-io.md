@@ -61,3 +61,9 @@ if p.exists():
 :::{warning}
 Always use `with open(...)` so files are closed automatically, even when errors occur.
 :::
+
+## Practice
+
+:::{tip} Try it yourself
+Write a list of names to a file, read it back, and save/load the same data as JSON.
+:::

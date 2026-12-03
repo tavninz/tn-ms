@@ -72,3 +72,9 @@ pip install -e .
 :::{tip}
 Add tests early. Small tests around core logic save time as the project grows.
 :::
+
+## Practice
+
+:::{tip} Try it yourself
+Create a small function, write a `pytest` test for it, and run `pytest -q`.
+:::

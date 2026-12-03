@@ -56,3 +56,9 @@ for n in islice(count(10, 2), 5):
 :::{tip}
 Use generators when you don't need all values in memory at once.
 :::
+
+## Practice
+
+:::{tip} Try it yourself
+Write a generator that yields Fibonacci numbers up to n and iterate over it with a `for` loop.
+:::

@@ -44,3 +44,9 @@ Generator expressions are memory-efficient because they produce values lazily.
 :::{warning}
 Avoid overly complex comprehensions. If it's hard to read, use a regular loop instead.
 :::
+
+## Practice
+
+:::{tip} Try it yourself
+Use a list comprehension to get squares of odd numbers 1-20, and a dict comprehension mapping numbers to their cubes.
+:::

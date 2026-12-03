@@ -58,3 +58,9 @@ print(a - b)  # difference: {1,2}
 :::{tip}
 Use sets for membership tests on large collections — `x in my_set` is typically faster than `x in my_list`.
 :::
+
+## Practice
+
+:::{tip} Try it yourself
+Build a dictionary for a student record and a set of completed courses; add a course and check membership.
+:::

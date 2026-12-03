@@ -62,3 +62,9 @@ print(age + 1)
 :::{tip}
 When handling user input in real programs, validate it before converting to avoid `ValueError`.
 :::
+
+## Practice
+
+:::{tip} Try it yourself
+Ask the user for two numbers and print their sum, difference, product, and whether the first is greater than the second.
+:::

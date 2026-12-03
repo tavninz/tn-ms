@@ -62,3 +62,9 @@ asyncio.run(main())
 :::{warning}
 Don't mix blocking CPU/I-O calls into async code without offloading (`asyncio.to_thread`, executors), or you'll block the event loop.
 :::
+
+## Practice
+
+:::{tip} Try it yourself
+Write an async function that simulates two I/O tasks with `asyncio.sleep` and runs them with `gather`.
+:::

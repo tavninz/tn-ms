@@ -77,3 +77,9 @@ class Account:
 :::{note}
 Prefer composition over inheritance when it makes the design simpler.
 :::
+
+## Practice
+
+:::{tip} Try it yourself
+Create a `BankAccount` class with deposit/withdraw methods and a property for balance; test invalid withdrawals.
+:::

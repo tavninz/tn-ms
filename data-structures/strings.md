@@ -52,3 +52,9 @@ print("hello".isalpha())   # True
 :::{note}
 Since strings are immutable, methods like `replace()` return a new string — they don't modify the original.
 :::
+
+## Practice
+
+:::{tip} Try it yourself
+Take a sentence, print it uppercased, count words, and replace one word using string methods.
+:::

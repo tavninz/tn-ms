@@ -3,34 +3,36 @@ version: 1
 project:
   id: 6b2f3d8a-1d6a-4f7e-9c2b-tnms-python-docs
   title: Python from Basics to Advanced
-  description: A practical Python guide from basics to advanced, built with MyST Markdown.
-  keywords: [python, tutorial, myst, programming]
+  description: A practical Python learning path from basics to advanced, built with MyST Markdown.
+  keywords: [python, tutorial, myst, programming, basics, advanced]
   authors:
     - name: TN-MS
   github: https://github.com/tn-ms/tn-ms.github.io
   toc:
     - file: index.md
-    - title: Cơ bản
+    - file: course-guide.md
+    - file: setup.md
+    - title: Basics
       children:
         - file: basics/getting-started.md
         - file: basics/variables-data-types.md
         - file: basics/operators-input.md
         - file: basics/control-flow.md
         - file: basics/functions.md
-    - title: Cấu trúc dữ liệu
+    - title: Data Structures
       children:
         - file: data-structures/lists-tuples.md
         - file: data-structures/dicts-sets.md
         - file: data-structures/strings.md
         - file: data-structures/comprehensions.md
-    - title: Trung cấp
+    - title: Intermediate
       children:
         - file: intermediate/modules-packages.md
         - file: intermediate/file-io.md
         - file: intermediate/errors-exceptions.md
         - file: intermediate/oop.md
         - file: intermediate/iterators-generators.md
-    - title: Nâng cao
+    - title: Advanced
       children:
         - file: advanced/decorators.md
         - file: advanced/context-managers.md

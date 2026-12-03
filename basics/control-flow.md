@@ -74,3 +74,9 @@ match status:
 :::{note}
 Keep conditions readable. If a condition is complex, extract it into a well-named variable or function.
 :::
+
+## Practice
+
+:::{tip} Try it yourself
+Write a program that classifies a score (0-100) into grades A/B/C/D/F using `if/elif/else`.
+:::

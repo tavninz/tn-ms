@@ -64,3 +64,9 @@ x = y = z = 0
 user_name = "tnms"   # good
 2name = "bad"        # SyntaxError
 ```
+
+## Practice
+
+:::{tip} Try it yourself
+Create variables for a product name, price, quantity, and in-stock flag. Print a summary line and the type of each variable.
+:::

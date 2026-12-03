@@ -74,3 +74,9 @@ def fib(n):
 :::{tip}
 Use `@wraps` in custom decorators so function name, docstring, and metadata are preserved.
 :::
+
+## Practice
+
+:::{tip} Try it yourself
+Write a `timer` decorator that prints how long a function takes to run.
+:::

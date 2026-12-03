@@ -78,3 +78,9 @@ def area(radius: float) -> float:
 :::{tip}
 Prefer normal `def` functions over lambdas when the logic is more than a simple expression.
 :::
+
+## Practice
+
+:::{tip} Try it yourself
+Write a function `is_even(n)` and another `describe_number(n)` that returns a string using `is_even`.
+:::
