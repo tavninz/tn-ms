@@ -20,11 +20,4 @@
 - [mypy](https://mypy.readthedocs.io/) / [Pyright](https://github.com/microsoft/pyright) - type checking
 - [pytest](https://docs.pytest.org/) - testing
 
-## MyST / This Site
 
-- [MyST Markdown](https://mystmd.org/)
-- [MyST Guide](https://mystmd.org/guide)
-
-:::{note}
-This documentation was generated as a MyST Markdown project. You can extend it by adding new `.md` files and updating `myst.yml`.
-:::

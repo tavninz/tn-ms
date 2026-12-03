@@ -65,21 +65,6 @@ Deactivate when done:
 deactivate
 ```
 
-## Running this documentation site locally
-
-This site is built with MyST Markdown.
-
-```bash
-npm install -g mystmd
-myst start
-```
-
-To build static HTML:
-
-```bash
-myst build --html
-```
-
 ## When something goes wrong
 
 | Problem | What to do |
