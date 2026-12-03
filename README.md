@@ -1,8 +1,15 @@
-# Python from Basics to Advanced
+# TN-MS Learning Hub
 
-A Python learning documentation site built with [MyST Markdown](https://mystmd.org/).
+Programming courses and documentation built with [MyST Markdown](https://mystmd.org/).
 
 Repository: [tavninz/tn-ms](https://github.com/tavninz/tn-ms)
+
+## Structure
+
+- `index.md` - site landing page
+- `course/index.md` - course catalog
+- `course/python/` - Python course (available)
+- `course/fastapi/`, `course/postgresql/`, `course/javascript/`, `course/es6/`, `course/reactjs/`, `course/material-ui/` - coming soon
 
 ## Local development
 
@@ -14,11 +21,7 @@ myst start
 ## Build static HTML
 
 ```bash
-myst build --html
+BASE_URL=/tn-ms myst build --html
 ```
 
-The output will be in `_build/html`.
-
-## Deployment
-
-This repository includes a GitHub Actions workflow to deploy to GitHub Pages.
+Output: `_build/html`

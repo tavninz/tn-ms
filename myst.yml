@@ -2,50 +2,72 @@
 version: 1
 project:
   id: 6b2f3d8a-1d6a-4f7e-9c2b-tnms-python-docs
-  title: Python from Basics to Advanced
-  description: A practical Python learning path from basics to advanced, built with MyST Markdown.
-  keywords: [python, tutorial, myst, programming, basics, advanced]
+  title: TN-MS Learning Hub
+  description: Programming courses and documentation by TN-MS.
+  keywords: [programming, python, fastapi, postgresql, javascript, react, myst]
   authors:
     - name: TN-MS
   github: https://github.com/tavninz/tn-ms
   toc:
     - file: index.md
-    - file: course-guide.md
-    - file: setup.md
-    - title: Basics
+    - file: course/index.md
+    - title: Python
       children:
-        - file: basics/getting-started.md
-        - file: basics/variables-data-types.md
-        - file: basics/operators-input.md
-        - file: basics/control-flow.md
-        - file: basics/functions.md
-    - title: Data Structures
+        - file: course/python/index.md
+        - file: course/python/course-guide.md
+        - file: course/python/setup.md
+        - title: Basics
+          children:
+            - file: course/python/basics/getting-started.md
+            - file: course/python/basics/variables-data-types.md
+            - file: course/python/basics/operators-input.md
+            - file: course/python/basics/control-flow.md
+            - file: course/python/basics/functions.md
+        - title: Data Structures
+          children:
+            - file: course/python/data-structures/lists-tuples.md
+            - file: course/python/data-structures/dicts-sets.md
+            - file: course/python/data-structures/strings.md
+            - file: course/python/data-structures/comprehensions.md
+        - title: Intermediate
+          children:
+            - file: course/python/intermediate/modules-packages.md
+            - file: course/python/intermediate/file-io.md
+            - file: course/python/intermediate/errors-exceptions.md
+            - file: course/python/intermediate/oop.md
+            - file: course/python/intermediate/iterators-generators.md
+        - title: Advanced
+          children:
+            - file: course/python/advanced/decorators.md
+            - file: course/python/advanced/context-managers.md
+            - file: course/python/advanced/type-hints.md
+            - file: course/python/advanced/concurrency.md
+            - file: course/python/advanced/testing-packaging.md
+        - file: course/python/resources.md
+    - title: FastAPI
       children:
-        - file: data-structures/lists-tuples.md
-        - file: data-structures/dicts-sets.md
-        - file: data-structures/strings.md
-        - file: data-structures/comprehensions.md
-    - title: Intermediate
+        - file: course/fastapi/index.md
+    - title: PostgreSQL
       children:
-        - file: intermediate/modules-packages.md
-        - file: intermediate/file-io.md
-        - file: intermediate/errors-exceptions.md
-        - file: intermediate/oop.md
-        - file: intermediate/iterators-generators.md
-    - title: Advanced
+        - file: course/postgresql/index.md
+    - title: JavaScript
       children:
-        - file: advanced/decorators.md
-        - file: advanced/context-managers.md
-        - file: advanced/type-hints.md
-        - file: advanced/concurrency.md
-        - file: advanced/testing-packaging.md
-    - file: resources.md
+        - file: course/javascript/index.md
+    - title: ES6
+      children:
+        - file: course/es6/index.md
+    - title: ReactJS
+      children:
+        - file: course/reactjs/index.md
+    - title: Material UI
+      children:
+        - file: course/material-ui/index.md
 
 site:
   template: book-theme
-  title: Python from Basics to Advanced
+  title: TN-MS Learning Hub
   options:
-    logo_text: Python Docs
+    logo_text: TN-MS Courses
   nav: []
   actions:
     - title: GitHub
