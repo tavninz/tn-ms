@@ -67,6 +67,8 @@ site:
   title: TN-MS Learning Hub
   options:
     logo_text: Learning Hub
+    logo: assets/logo.jpg
+    favicon: assets/logo.jpg
   nav: []
   actions:
     - title: GitHub
