@@ -1,8 +1,8 @@
 version: 1
 project:
   id: 6b2f3d8a-1d6a-4f7e-9c2b-tnms-python-docs
-  title: TN-MS Learning Hub
-  description: Programming courses and documentation by TN-MS.
+  title: Learning Hub
+  description: Programming courses and documentation.
   keywords: [programming, python, fastapi, postgresql, javascript, react, myst]
   authors:
     - name: TN-MS
@@ -64,7 +64,7 @@ project:
 
 site:
   template: book-theme
-  title: TN-MS Learning Hub
+  title: Learning Hub
   options:
     logo_text: Learning Hub
     logo: assets/logo.jpg

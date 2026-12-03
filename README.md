@@ -1,4 +1,4 @@
-# TN-MS Learning Hub
+# Learning Hub
 
 Programming courses and documentation.
 

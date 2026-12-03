@@ -1,6 +1,6 @@
-# TN-MS Learning Hub
+# Learning Hub
 
-Welcome to **TN-MS Learning Hub** — a collection of programming courses and documentation.
+Welcome to **Learning Hub** — a collection of programming courses and documentation.
 
 ## Courses
 
