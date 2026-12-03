@@ -18,6 +18,9 @@ This course takes a different path. Instead of isolated tricks, you learn Python
 | **Data Structures** | Lists, dicts, sets, strings, comprehensions | Model and transform real data efficiently |
 | **Intermediate** | Modules, files, errors, OOP, generators | Organize code, persist data, handle failures, design objects |
 | **Advanced** | Decorators, context managers, typing, concurrency, testing/packaging | Write robust, scalable, and professional Python |
+| **Data Analytics** | NumPy, Pandas, cleaning, visualization, EDA | Load, clean, analyze, and visualize data |
+| **Data Science** | Workflow, statistics, feature engineering | Build a foundation for data-driven modeling |
+| **Machine Learning** | ML basics, regression, classification, evaluation | Train and evaluate basic ML models |
 
 ## Start here
 
@@ -49,6 +52,33 @@ This course takes a different path. Instead of isolated tricks, you learn Python
 | 17 | Type Hints | Annotations, generics, `mypy`/`pyright` | [Open](advanced/type-hints.ipynb) |
 | 18 | Concurrency | Threads, processes, `asyncio` | [Open](advanced/concurrency.ipynb) |
 | 19 | Testing & Packaging | `pytest`, venv, `pyproject.toml` | [Open](advanced/testing-packaging.ipynb) |
+
+## Data Analytics Track
+
+| # | Topic | You learn | Read |
+|---|---|---|---|
+| 20 | NumPy Basics | Arrays, vectorized ops, indexing, masks | [Open](data-analytics/numpy-basics.ipynb) |
+| 21 | Pandas Basics | Series/DataFrame, selecting, filtering | [Open](data-analytics/pandas-basics.ipynb) |
+| 22 | Data Cleaning | Missing values, duplicates, type fixes | [Open](data-analytics/data-cleaning.ipynb) |
+| 23 | Data Visualization | Line/bar/hist/scatter, chart customization | [Open](data-analytics/visualization.ipynb) |
+| 24 | EDA Workflow | Inspect, quality checks, groupby, insights | [Open](data-analytics/eda-workflow.ipynb) |
+
+## Data Science Track
+
+| # | Topic | You learn | Read |
+|---|---|---|---|
+| 25 | Python for Data Science Workflow | DS lifecycle, CSV/data workflow | [Open](data-science/python-for-data-science.ipynb) |
+| 26 | Statistics Foundations | Mean/median/std, correlation, distributions | [Open](data-science/statistics-foundations.ipynb) |
+| 27 | Feature Engineering Basics | Derived features, encoding, scaling | [Open](data-science/feature-engineering.ipynb) |
+
+## Machine Learning Track
+
+| # | Topic | You learn | Read |
+|---|---|---|---|
+| 28 | Intro to Machine Learning | ML types, train/test split, workflow | [Open](machine-learning/intro-ml.ipynb) |
+| 29 | Linear Regression | Fit/predict/evaluate regression models | [Open](machine-learning/linear-regression.ipynb) |
+| 30 | Classification Basics | Logistic regression, KNN, probabilities | [Open](machine-learning/classification-basics.ipynb) |
+| 31 | Model Evaluation | MAE/MSE/R2, accuracy, confusion matrix | [Open](machine-learning/model-evaluation.ipynb) |
 
 ## Reference
 

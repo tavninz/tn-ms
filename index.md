@@ -8,7 +8,7 @@ Explore the courses below. More content will be added over time.
 
 | Course | Level | Status | Link |
 |---|---|---:|---|
-| Python | Basic → Advanced | Available | [Open](course/python/index.md) |
+| Python | Basic → Advanced, Data Analytics, Data Science, ML | Available | [Open](course/python/index.md) |
 | FastAPI Framework | Intermediate | Coming soon | [Open](course/fastapi/index.md) |
 | PostgreSQL | Basic → Intermediate | Coming soon | [Open](course/postgresql/index.md) |
 | JavaScript | Basic → Advanced | Coming soon | [Open](course/javascript/index.md) |

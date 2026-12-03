@@ -4,7 +4,7 @@ This section contains all programming courses. Select a course to start learning
 
 ## Available courses
 
-- [**Python**](python/index.md) — From basics to advanced: syntax, data structures, OOP, concurrency, testing, and more.
+- [**Python**](python/index.md) — From basics to advanced, plus data analytics, data science, and machine learning foundations.
 
 ## Coming soon
 

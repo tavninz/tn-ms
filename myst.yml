@@ -42,6 +42,24 @@ project:
             - file: course/python/advanced/type-hints.ipynb
             - file: course/python/advanced/concurrency.ipynb
             - file: course/python/advanced/testing-packaging.ipynb
+        - title: Data Analytics
+          children:
+            - file: course/python/data-analytics/numpy-basics.ipynb
+            - file: course/python/data-analytics/pandas-basics.ipynb
+            - file: course/python/data-analytics/data-cleaning.ipynb
+            - file: course/python/data-analytics/visualization.ipynb
+            - file: course/python/data-analytics/eda-workflow.ipynb
+        - title: Data Science
+          children:
+            - file: course/python/data-science/python-for-data-science.ipynb
+            - file: course/python/data-science/statistics-foundations.ipynb
+            - file: course/python/data-science/feature-engineering.ipynb
+        - title: Machine Learning
+          children:
+            - file: course/python/machine-learning/intro-ml.ipynb
+            - file: course/python/machine-learning/linear-regression.ipynb
+            - file: course/python/machine-learning/classification-basics.ipynb
+            - file: course/python/machine-learning/model-evaluation.ipynb
         - file: course/python/resources.md
     - title: FastAPI
       children:
