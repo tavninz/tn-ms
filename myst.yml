@@ -67,7 +67,7 @@ site:
   template: book-theme
   title: TN-MS Learning Hub
   options:
-    logo_text: TN-MS Courses
+    logo_text: Learning Hub
   nav: []
   actions:
     - title: GitHub
