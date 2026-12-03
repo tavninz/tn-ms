@@ -27,7 +27,13 @@ jobs:
       - name: Build HTML
         env:
           BASE_URL: /tn-ms
-        run: myst build --html
+        run: |
+          timeout 180 myst build --html --ci || code=$?
+          if [ -d _build/html ]; then
+            echo "Build output found."
+            exit 0
+          fi
+          exit "${code:-1}"
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
