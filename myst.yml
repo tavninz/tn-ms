@@ -1,0 +1,51 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: 6b2f3d8a-1d6a-4f7e-9c2b-tnms-python-docs
+  title: Python from Basics to Advanced
+  description: A practical Python guide from basics to advanced, built with MyST Markdown.
+  keywords: [python, tutorial, myst, programming]
+  authors:
+    - name: TN-MS
+  github: https://github.com/tn-ms/tn-ms.github.io
+  toc:
+    - file: index.md
+    - title: Cơ bản
+      children:
+        - file: basics/getting-started.md
+        - file: basics/variables-data-types.md
+        - file: basics/operators-input.md
+        - file: basics/control-flow.md
+        - file: basics/functions.md
+    - title: Cấu trúc dữ liệu
+      children:
+        - file: data-structures/lists-tuples.md
+        - file: data-structures/dicts-sets.md
+        - file: data-structures/strings.md
+        - file: data-structures/comprehensions.md
+    - title: Trung cấp
+      children:
+        - file: intermediate/modules-packages.md
+        - file: intermediate/file-io.md
+        - file: intermediate/errors-exceptions.md
+        - file: intermediate/oop.md
+        - file: intermediate/iterators-generators.md
+    - title: Nâng cao
+      children:
+        - file: advanced/decorators.md
+        - file: advanced/context-managers.md
+        - file: advanced/type-hints.md
+        - file: advanced/concurrency.md
+        - file: advanced/testing-packaging.md
+    - file: resources.md
+
+site:
+  template: book-theme
+  title: Python from Basics to Advanced
+  options:
+    logo_text: Python Docs
+  nav: []
+  actions:
+    - title: GitHub
+      url: https://github.com/tn-ms/tn-ms.github.io
+  domains: []
