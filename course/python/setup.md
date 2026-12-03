@@ -90,4 +90,4 @@ myst build --html
 | Code runs but gives wrong result | Add `print()` checks, simplify the input, trace line by line. |
 | `SyntaxError` | Check quotes, colons, parentheses, and indentation near the reported line. |
 
-Ready? Go to [Getting Started](basics/getting-started.md).
+Ready? Go to [Getting Started](basics/getting-started.ipynb).

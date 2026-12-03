@@ -23,32 +23,32 @@ This course takes a different path. Instead of isolated tricks, you learn Python
 
 1. **Set up Python.** Follow the [Setup](setup.md) guide.
 2. **Read the guide.** The [Course Guide](course-guide.md) explains how to get the most out of this path.
-3. **Follow the path.** Start at [Getting Started](basics/getting-started.md), or jump to the section you need.
+3. **Follow the path.** Start at [Getting Started](basics/getting-started.ipynb), or jump to the section you need.
 4. **Practice actively.** Run every example, change values, break things on purpose, and fix them.
 
 ## Learning path
 
 | # | Topic | You learn | Read |
 |---|---|---|---|
-| 1 | Getting Started | Install Python, REPL, scripts, style basics | [Open](basics/getting-started.md) |
-| 2 | Variables & Data Types | `int`, `float`, `str`, `bool`, `None`, conversion | [Open](basics/variables-data-types.md) |
-| 3 | Operators & Input | Arithmetic, comparison, logic, `input()` | [Open](basics/operators-input.md) |
-| 4 | Control Flow | `if`, `for`, `while`, `break`, `match` | [Open](basics/control-flow.md) |
-| 5 | Functions | `def`, args, return, lambda, docstrings | [Open](basics/functions.md) |
-| 6 | Lists & Tuples | Ordered collections, slicing, mutability | [Open](data-structures/lists-tuples.md) |
-| 7 | Dictionaries & Sets | Key-value mapping, uniqueness, set operations | [Open](data-structures/dicts-sets.md) |
-| 8 | Strings | Formatting, methods, slicing, Unicode text | [Open](data-structures/strings.md) |
-| 9 | Comprehensions | List/dict/set comprehensions, generator expressions | [Open](data-structures/comprehensions.md) |
-| 10 | Modules & Packages | Imports, stdlib, project structure | [Open](intermediate/modules-packages.md) |
-| 11 | File I/O | Read/write files, JSON, `pathlib` | [Open](intermediate/file-io.md) |
-| 12 | Errors & Exceptions | `try/except`, raising, custom exceptions | [Open](intermediate/errors-exceptions.md) |
-| 13 | OOP | Classes, inheritance, dataclasses, properties | [Open](intermediate/oop.md) |
-| 14 | Iterators & Generators | `iter`, `next`, `yield`, `itertools` | [Open](intermediate/iterators-generators.md) |
-| 15 | Decorators | Wrappers, `@wraps`, decorator factories | [Open](advanced/decorators.md) |
-| 16 | Context Managers | `with`, `__enter__/__exit__`, `contextlib` | [Open](advanced/context-managers.md) |
-| 17 | Type Hints | Annotations, generics, `mypy`/`pyright` | [Open](advanced/type-hints.md) |
-| 18 | Concurrency | Threads, processes, `asyncio` | [Open](advanced/concurrency.md) |
-| 19 | Testing & Packaging | `pytest`, venv, `pyproject.toml` | [Open](advanced/testing-packaging.md) |
+| 1 | Getting Started | Install Python, REPL, scripts, style basics | [Open](basics/getting-started.ipynb) |
+| 2 | Variables & Data Types | `int`, `float`, `str`, `bool`, `None`, conversion | [Open](basics/variables-data-types.ipynb) |
+| 3 | Operators & Input | Arithmetic, comparison, logic, `input()` | [Open](basics/operators-input.ipynb) |
+| 4 | Control Flow | `if`, `for`, `while`, `break`, `match` | [Open](basics/control-flow.ipynb) |
+| 5 | Functions | `def`, args, return, lambda, docstrings | [Open](basics/functions.ipynb) |
+| 6 | Lists & Tuples | Ordered collections, slicing, mutability | [Open](data-structures/lists-tuples.ipynb) |
+| 7 | Dictionaries & Sets | Key-value mapping, uniqueness, set operations | [Open](data-structures/dicts-sets.ipynb) |
+| 8 | Strings | Formatting, methods, slicing, Unicode text | [Open](data-structures/strings.ipynb) |
+| 9 | Comprehensions | List/dict/set comprehensions, generator expressions | [Open](data-structures/comprehensions.ipynb) |
+| 10 | Modules & Packages | Imports, stdlib, project structure | [Open](intermediate/modules-packages.ipynb) |
+| 11 | File I/O | Read/write files, JSON, `pathlib` | [Open](intermediate/file-io.ipynb) |
+| 12 | Errors & Exceptions | `try/except`, raising, custom exceptions | [Open](intermediate/errors-exceptions.ipynb) |
+| 13 | OOP | Classes, inheritance, dataclasses, properties | [Open](intermediate/oop.ipynb) |
+| 14 | Iterators & Generators | `iter`, `next`, `yield`, `itertools` | [Open](intermediate/iterators-generators.ipynb) |
+| 15 | Decorators | Wrappers, `@wraps`, decorator factories | [Open](advanced/decorators.ipynb) |
+| 16 | Context Managers | `with`, `__enter__/__exit__`, `contextlib` | [Open](advanced/context-managers.ipynb) |
+| 17 | Type Hints | Annotations, generics, `mypy`/`pyright` | [Open](advanced/type-hints.ipynb) |
+| 18 | Concurrency | Threads, processes, `asyncio` | [Open](advanced/concurrency.ipynb) |
+| 19 | Testing & Packaging | `pytest`, venv, `pyproject.toml` | [Open](advanced/testing-packaging.ipynb) |
 
 ## Reference
 

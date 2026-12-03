@@ -52,4 +52,4 @@ Each page follows a practical pattern:
 
 ## Next step
 
-Go to [Setup](setup.md) if you haven't prepared your environment, or jump into [Getting Started](basics/getting-started.md).
+Go to [Setup](setup.md) if you haven't prepared your environment, or jump into [Getting Started](basics/getting-started.ipynb).

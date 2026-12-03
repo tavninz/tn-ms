@@ -18,31 +18,31 @@ project:
         - file: course/python/setup.md
         - title: Basics
           children:
-            - file: course/python/basics/getting-started.md
-            - file: course/python/basics/variables-data-types.md
-            - file: course/python/basics/operators-input.md
-            - file: course/python/basics/control-flow.md
-            - file: course/python/basics/functions.md
+            - file: course/python/basics/getting-started.ipynb
+            - file: course/python/basics/variables-data-types.ipynb
+            - file: course/python/basics/operators-input.ipynb
+            - file: course/python/basics/control-flow.ipynb
+            - file: course/python/basics/functions.ipynb
         - title: Data Structures
           children:
-            - file: course/python/data-structures/lists-tuples.md
-            - file: course/python/data-structures/dicts-sets.md
-            - file: course/python/data-structures/strings.md
-            - file: course/python/data-structures/comprehensions.md
+            - file: course/python/data-structures/lists-tuples.ipynb
+            - file: course/python/data-structures/dicts-sets.ipynb
+            - file: course/python/data-structures/strings.ipynb
+            - file: course/python/data-structures/comprehensions.ipynb
         - title: Intermediate
           children:
-            - file: course/python/intermediate/modules-packages.md
-            - file: course/python/intermediate/file-io.md
-            - file: course/python/intermediate/errors-exceptions.md
-            - file: course/python/intermediate/oop.md
-            - file: course/python/intermediate/iterators-generators.md
+            - file: course/python/intermediate/modules-packages.ipynb
+            - file: course/python/intermediate/file-io.ipynb
+            - file: course/python/intermediate/errors-exceptions.ipynb
+            - file: course/python/intermediate/oop.ipynb
+            - file: course/python/intermediate/iterators-generators.ipynb
         - title: Advanced
           children:
-            - file: course/python/advanced/decorators.md
-            - file: course/python/advanced/context-managers.md
-            - file: course/python/advanced/type-hints.md
-            - file: course/python/advanced/concurrency.md
-            - file: course/python/advanced/testing-packaging.md
+            - file: course/python/advanced/decorators.ipynb
+            - file: course/python/advanced/context-managers.ipynb
+            - file: course/python/advanced/type-hints.ipynb
+            - file: course/python/advanced/concurrency.ipynb
+            - file: course/python/advanced/testing-packaging.ipynb
         - file: course/python/resources.md
     - title: FastAPI
       children:
